@@ -1,0 +1,186 @@
+/* ===========================
+   STYLE GLOBAL
+=========================== */
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+    max-width: 900px;
+    margin: auto;
+}
+
+/* ===========================
+   LOGO
+=========================== */
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.noir { color: #000000; }
+.jaune { color: #FFD700; }
+.rouge { color: #D40000; }
+
+/* ===========================
+   HEADER + NAVIGATION
+=========================== */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background: white;
+    border-bottom: 3px solid #D40000;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #D40000;
+}
+
+.actif {
+    color: #D40000;
+}
+
+/* ===========================
+   HERO
+=========================== */
+
+.hero {
+    position: relative;
+    height: 320px;
+    border-radius: 12px;
+    overflow: hidden;
+
+    /*  le texte EN COLONNE */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 20px;
+}
+
+/* Photo de fond */
+.hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('images/atomium.jpg');
+    background-size: cover;
+    background-position: center;
+    filter: brightness(0.65); /* lisibilité  */
+    z-index: 1;
+}
+
+/* Texte */
+.hero h1,
+.hero p {
+    position: relative;
+    z-index: 2;
+    color: white;
+    margin: 0;
+}
+
+.hero h1 {
+    font-size: 2.6rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    text-shadow: 0 3px 6px rgba(0,0,0,0.4);
+}
+
+.hero p {
+    font-size: 1.2rem;
+    opacity: 0.95;
+}
+/* ===========================
+   MISE EN PAGE
+=========================== */
+
+main {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Zone principale */
+.contenu {
+    flex: 3;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #ccc;
+}
+
+/* Sidebar (uniquement accueil + contact) */
+.sidebar {
+    flex: 1;
+    background: #eeeeee;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #ccc;
+}
+
+.sidebar ul {
+    padding-left: 20px;
+}
+
+/* ===========================
+   FORMULAIRE
+=========================== */
+
+input, textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #bbb;
+    border-radius: 5px;
+}
+
+button {
+    background-color: #D40000;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #A00000;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+footer {
+    background: #000;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
