@@ -183,3 +183,49 @@ footer {
     margin-top: 20px;
     border-radius: 10px;
 }
+
+/* ===========================
+   ADAPTATION MOBILE 
+=========================== */
+@media (max-width: 768px) {
+    
+    /* 1. Éviter que le contenu colle aux bords de l'écran */
+    body {
+        padding: 0 10px;
+    }
+
+    /* 2. Passer le header en colonne (Logo au-dessus, menu en dessous) */
+    header {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    /* Permettre au menu de s'enrouler si les liens sont trop longs */
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    /* 3. Ajuster la taille des titres du Hero pour les petits écrans */
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+    
+    .hero p {
+        font-size: 1rem;
+    }
+
+    /* 4. Passer le contenu et la sidebar l'un en dessous de l'autre */
+    main {
+        flex-direction: column;
+    }
+
+    /* La sidebar passe en dessous avec une largeur complète */
+    .sidebar {
+        flex: none;
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
